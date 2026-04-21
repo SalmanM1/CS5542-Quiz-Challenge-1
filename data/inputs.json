@@ -1,0 +1,51 @@
+{
+  "description": "Structured product metadata for the E-Commerce Product Image Generation pipeline. Each record mirrors the minimal set of fields a real product-catalog API would expose (title, category, brand-style, key attributes, target view). The pipeline converts this record into a prompt and generates a studio-style catalog image for the product.",
+  "source_schema_reference": "Amazon Product Data (He, McAuley 2016) + DeepFashion attribute vocabulary",
+  "products": [
+    {
+      "id": "P1",
+      "title": "low-top running sneaker",
+      "category": "footwear / athletic",
+      "color": "red and white",
+      "material": "breathable mesh upper, rubber sole",
+      "attributes": "lace-up, padded tongue, athletic silhouette",
+      "view": "three-quarter view, product isolated"
+    },
+    {
+      "id": "P2",
+      "title": "leather crossbody handbag",
+      "category": "accessories / bags",
+      "color": "black",
+      "material": "smooth grain leather, gold-tone hardware",
+      "attributes": "adjustable strap, front flap closure, minimalist",
+      "view": "front view, product centered"
+    },
+    {
+      "id": "P3",
+      "title": "ceramic coffee mug",
+      "category": "home / kitchenware",
+      "color": "matte black",
+      "material": "stoneware ceramic",
+      "attributes": "12 ounce capacity, C-handle, modern minimal shape",
+      "view": "slight angle view, product centered"
+    },
+    {
+      "id": "P4",
+      "title": "modern desk lamp",
+      "category": "home / lighting",
+      "color": "natural oak and brushed brass",
+      "material": "solid oak wood arm, linen drum shade",
+      "attributes": "adjustable arm, warm LED bulb, Scandinavian style",
+      "view": "three-quarter view, product isolated"
+    },
+    {
+      "id": "P5",
+      "title": "wireless earbuds with charging case",
+      "category": "electronics / audio",
+      "color": "pearl white",
+      "material": "matte ABS plastic, metallic accents",
+      "attributes": "case open, earbuds visible, premium tech aesthetic",
+      "view": "front view, product centered"
+    }
+  ]
+}
